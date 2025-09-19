@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Plate2Plate</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      margin: 0;
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    form {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    input, textarea, button {
+      display: block;
+      width: 100%;
+      margin: 8px 0;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #4CAF50;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      background: #fff;
+      margin: 6px 0;
+      padding: 10px;
+      border-radius: 5px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .claim-btn {
+      background: #007bff;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      border: none;
+    }
+    .claim-btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body> <header>
+    <img src="https://img.icons8.com/ios-filled/100/ffffff/meal.png" alt="Plate2Plate Logo">
+    <h1>Plate2Plate</h1>
+    <p class="tagline">Connect extra food to those in need.</p>
+  </header>
+<div class="container">
+  <h1>Welcome to Plate2Plate</h1>
+
+  <form id="donationForm">
+    <h2>Donate Food</h2>
+    <input type="text" id="foodItem" placeholder="Food Item" required>
+    <input type="number" id="quantity" placeholder="Quantity" required>
+    <input type="text" id="location" placeholder="Donor Location" required>
+    <input type="date" id="expiry" required>
+    <textarea id="notes" placeholder="Additional Notes"></textarea>
+    <button type="submit">Submit Donation</button>
+  </form> <hr />
+</div>
+<div class="container">
+  <!-- Filter Section -->
+  <h2>🔍 Filter Donations</h2>
+  <form id="filterForm">
+    <input id="filterLocation" placeholder="Filter by location" />
+    <input id="filterFoodItem" placeholder="Filter by food item" />
+    <button type="submit">Apply Filters</button>
+    <button type="button" id="clearFilters">Clear</button>
+  </form> 
+</div>
+<div class="container">
+  <hr />
+  <h2>Available Donations</h2>
+  <ul id="donationList"></ul>
+</div>
+<div class="container">
+  <h2>Claimed Donations</h2>
+  <ul id="claimedDonationList"></ul>
+</div>
+  <footer>
+    <p>© 2025 Plate2Plate | Hackathon Project</p>
+  </footer>
+  <!-- Load app.js as a module -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
